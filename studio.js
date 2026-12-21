@@ -1,0 +1,18 @@
+const objects={
+ box:'<path fill="url(#blue)" d="M8 29L56 40V97L8 81Z"/><path fill="#182fba" d="M56 40L94 23V78L56 97Z"/><path fill="#91ccff" d="M8 29L48 13L94 23L56 41Z"/><path fill="#ecff78" d="M27 21L74 32V56L82 52V29L36 18Z"/><path stroke="white" stroke-width="4" d="M18 65l20 6m-20 1 13 4"/>',
+ mug:'<path fill="none" stroke="url(#pink)" stroke-width="10" d="M65 42Q97 30 91 58Q88 74 65 73"/><path fill="url(#pink)" d="M9 29H75L72 81C71 99 14 99 13 81Z"/><ellipse fill="#ffdfe9" cx="42" cy="29" rx="33" ry="11"/><ellipse fill="#692816" cx="42" cy="30" rx="29" ry="8"/><path fill="none" stroke="white" stroke-width="4" stroke-linecap="round" d="M30 54v4m14-4v4M26 66q10 15 22 1"/>',
+ book:'<g transform="rotate(-9 50 75)"><rect x="4" y="64" width="91" height="23" rx="6" fill="#2533a3"/><rect x="10" y="64" width="84" height="19" rx="5" fill="white"/><path fill="url(#blue)" d="M4 68L24 28H86L95 68Z"/><path fill="#fff" d="M30 37H72L73 47H27Z"/><path fill="#ff4872" d="M68 67h11v29l-6-6-5 5Z"/></g>',
+ star:'<path fill="#ea6b08" d="M47 11Q52 5 57 14L68 37L93 41Q101 44 94 53L75 70L78 92Q76 102 65 96L46 85L22 96Q13 98 16 85L21 65L4 45Q2 37 11 36Z"/><path fill="url(#gold)" d="M41 12Q47 0 54 12L66 34L89 36Q101 37 92 48L73 65L77 85Q79 96 67 91L46 79L24 90Q12 94 16 82L21 62L5 45Q-2 35 11 34L31 32Z"/><path stroke="#452238" stroke-linecap="round" stroke-width="5" d="M37 46v7m18-7v7"/>',
+ play:'<rect fill="url(#pink)" x="1" y="27" width="98" height="69" rx="22"/><path fill="white" d="M40 42L72 60L40 78Z"/>',
+ film:'<rect fill="url(#ink)" x="6" y="36" width="88" height="59" rx="8"/><g transform="rotate(-15 6 36)"><rect x="6" y="23" width="88" height="15" rx="3" fill="#242131"/><path stroke="#fff" stroke-width="10" d="M16 23l9 15m13-15 9 15m13-15 9 15m13-15 9 15"/></g><path stroke="white" stroke-width="3" d="M17 54H84M17 68H84M17 82H84M43 68V82"/>',
+ toy:'<g fill="url(#pink)"><circle cx="20" cy="31" r="19"/><circle cx="80" cy="31" r="19"/><rect x="9" y="23" width="82" height="72" rx="35"/></g><ellipse cx="47" cy="69" rx="18" ry="14" fill="#fff1da"/><path stroke="#311328" stroke-width="7" stroke-linecap="round" d="M29 52v4m36-4v4M44 66h6"/>',
+ ball:'<circle fill="url(#blue)" cx="50" cy="56" r="43"/><path stroke="white" stroke-width="6" fill="none" d="M31 66Q51 87 71 60M36 42v11m21-13v10" stroke-linecap="round"/>',
+ chips:['ink','pink','gold'].map((c,i)=>'<g transform="rotate('+(-28+i*29)+' 35 82)"><rect fill="url(#'+c+')" x="22" y="15" width="32" height="80" rx="5"/><rect x="22" y="68" width="32" height="27" rx="4" fill="white"/><circle cx="36" cy="82" r="4" fill="#222"/></g>').join(''),
+ pen:'<g transform="rotate(16 50 50)"><path fill="url(#gold)" d="M36 25L49 1L62 25V91H36Z"/><path fill="#282835" d="M43 13L49 1L56 13Z"/><rect x="36" y="76" width="26" height="19" rx="5" fill="url(#pink)"/><path stroke="#dedfe7" stroke-width="9" d="M36 75H62"/></g>'
+}
+const kits=['mug book star ball','box chips book mug','toy star ball mug','film ball star play','pen book chips mug']
+const studio=document.createElement('div')
+studio.className='studio'
+studio.setAttribute('aria-hidden','true')
+document.querySelector(".stage").prepend(studio)
+studio.innerHTML='<svg width="0" height="0" style="position:absolute;width:0;height:0"><defs>'+Object.entries({pink:['#fff0fb','#ff60a0','#be1246'],blue:['#d6ffff','#4788ff','#151486'],gold:['#fffec2','#ffcf13','#f3780e'],ink:['#79788b','#323348','#141329']}).map(([id,c])=>'<radialGradient id="'+id+'" cx="29%" cy="19%" r="86%"><stop stop-color="'+c[0]+'"/><stop offset=".49" stop-color="'+c[1]+'"/><stop offset="1" stop-color="'+c[2]+'"/></radialGradient>').join('')+'</defs></svg>'

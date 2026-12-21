@@ -1,0 +1,36 @@
+#selectMode{display:none}.work #selectMode{display:flex}
+#turn{inset:0;margin:0;padding:0;max-width:none;max-height:none;width:100%;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 34% 35%,#fff6ea,#f5e2d5 60%,#efd4c2);user-select:none;touch-action:none}
+#turn::backdrop{background:#f5e1d4}
+#turn .topline,#turn .hint{position:absolute;left:4%;right:4%;display:flex;justify-content:space-between;align-items:center;top:3%;font-weight:bold;z-index:40}
+#turn .hint{top:auto;bottom:4%;font:12px monospace;letter-spacing:.05em}
+#board{position:absolute;top:44%;left:50%;width:min(94vw,136dvh);aspect-ratio:5/3;translate:-50% -50%;cursor:grab}
+#board:active,#board:active button{cursor:grabbing}
+#board svg{width:100%;overflow:visible;pointer-events:none}
+#turn .dial{position:absolute;top:87%;left:50%;translate:-50% -50%;display:flex;align-items:center;gap:2vw;z-index:42}
+#turn .dial button{justify-content:center;width:46px;border:1px solid #42271855;border-radius:50%;font-size:23px}
+#turn #field{border:none;width:8em;font:italic clamp(28px,4.6vmin,68px) Georgia,serif;letter-spacing:-.05em;color:var(--blue);white-space:nowrap}
+#turn button:focus-visible{outline-offset:0}
+@media(max-aspect-ratio:1/1){#board{width:106vw;top:47%}#turn .dial{top:calc(47% + 30vw)}#turn #field{font-size:6.8vw}#turn .hint{font-size:10px}#selectMode{font-size:12px}}
+@media(max-height:540px){#turn .hint{display:none}#turn .dial{top:91%}}
+#turn{background:radial-gradient(ellipse at 48% 43%,#fffaf4,#f6eee6 58%,#eedfd2)}
+#board{width:min(98vw,120dvh);aspect-ratio:1040/720;top:59%}
+#board #heroPick,#heroPick canvas{width:100%;height:100%;display:block;cursor:grab}
+#turn .dial{top:13%;gap:1.2vw}
+#turn #field{font:600 clamp(26px,4.9vmin,64px) Arial,sans-serif;letter-spacing:-.06em;width:8.2em;color:#281f1d}
+#turn .dial button{border:none;font-size:26px}
+#turn #field:focus-visible{outline:0}
+#tray{display:none}
+#turn .hint{bottom:3%}
+@media(max-aspect-ratio:1/1){#turn .dial{top:20%}#board{width:104vw;top:53%}#turn #field{font-size:5.7vw}}
+@media(max-aspect-ratio:3/4){#turn .dial{top:calc(50% - 45vw)}#board{top:51%}}
+@media(max-height:500px){#turn .topline{font-size:12px}#turn #field{font-size:5.5dvh}}
+#turn #heroPick:focus-visible{outline:none}#turn #field:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+
+/* VER.35 2안: 상단 Work Index 옆 Studio 버튼(작은 원형 책상 아이콘). 분야 페이지에서만 보인다. */
+#miniDesk{display:none}
+.studio2 .work #miniDesk{display:flex;margin-left:auto;margin-right:clamp(18px,2.6vw,38px);gap:.55em}
+#miniDesk svg{width:2.1em;height:auto;overflow:visible}
+#miniDesk circle{fill:#fff8;stroke:currentColor;stroke-width:1.2;transition:fill .2s,r .2s}
+#miniDesk circle.on{fill:var(--blue);stroke:var(--blue);r:3.4}
+#miniDesk:hover svg{transform:translateY(-1px);transition:transform .2s}
+@media(max-width:560px){#miniDesk span{display:none}.studio2 .work #miniDesk{margin-right:10px}}

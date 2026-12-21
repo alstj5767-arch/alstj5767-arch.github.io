@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Minseo Kim — Visual Designer</title>
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="turntable.css">
+<div id="loader" role="status" aria-label="Loading"><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M16 0v32M0 16h32M5 5l22 22M5 27L27 5"/></svg></div>
+<main class="stage">
+<div class="scene" aria-hidden="true"><div id="brandPoster" hidden><img src="brand.png" alt=""></div><div id="characterPoster" hidden><img src="character-pose.png" alt="" fetchpriority="low"></div><div id="motionPoster" hidden><img src="motion.png" alt="" fetchpriority="low"></div><div id="spray" hidden><img src="graphic.png" alt=""><div id="action" hidden><img src="studio-plate.png" alt=""><canvas id="arm"></canvas></div><canvas id="lettering" width="1086" height="1448"></canvas></div><div id="wide"><img src="standing.png" alt="" fetchpriority="high"><div id="props"></div></div><img id="high" src="look.png" alt="" fetchpriority="high"></div>
+<header><button id="home"><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="5"><path d="M16 0v32M0 16h32M5 5l22 22M5 27L27 5"/></svg>Minseo Kim</button><button id="indexBtn"><svg viewBox="0 0 18 18" fill="currentColor"><path d="M0 0h7v7H0zM11 0h7v7h-7zM0 11h7v7H0zM11 11h7v7h-7z"/></svg>Work Index</button></header>
+<section><h1 aria-live="polite" aria-atomic="true"></h1><div id="closing" hidden>
+ <svg id="letter" viewBox="0 0 200 160" aria-hidden="true">
+  <path fill="#dcb59c" d="M10 62L90 8Q100 1 110 8L190 62V145H10Z"/>
+  <g id="note">
+   <rect x="28" y="21" width="144" height="102" rx="5" fill="#fff9e9"/>
+   <path d="M100 35V79M78 57H122M84 41L116 73M84 73L116 41" stroke="#173f9c" stroke-width="7"/>
+  </g>
+  <path fill="#eecfb9" d="M10 62L100 111L190 62V145Q190 151 184 151H16Q10 151 10 145Z"/>
+  <path fill="#fbe7d7" d="M11 148L90 98Q100 92 110 98L189 148Q187 151 184 151H16Q12 151 11 148Z"/>
+ </svg>
+ <div id="addresses">
+  <small lang="ko">연락처 가안</small>
+  <div>minseo@example.com</div>
+  <div>@minseo_sample</div>
+ </div>
+</div>
+</section>
+<footer><button id="replay"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 3v7h7"/></svg>Replay</button><button id="drag"><i></i>Drag to explore<i></i></button><nav aria-label="Sections"></nav></footer>
+</main>
+<div id="shelf" hidden>
+<div class="shelfTop"><button id="backTop">↑ &nbsp; Back</button><strong id="category"></strong><button id="browse">Work Index</button></div>
+<div id="tiles"></div>
+<button id="contactNext" hidden>Contact →</button><button id="endTop">Back to top ↑</button>
+</div>
+<dialog><button id="close" aria-label="Close">×</button><article></article></dialog>
+<script src="studio.js"></script><script src="brand.js"></script><script src="cases.js"></script><script src="gallery.js"></script><script src="app.js"></script><script src="turntable.js"></script></html>
